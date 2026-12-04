@@ -117,7 +117,7 @@ function Footer() {
           </div>
           <div className="cards w-[320px] ">
             <div className="footer_logo w-full ">
-                <img className=" w-45 h-10 " src="/public/img/Nomsiz dizayn (1).png" alt="" />
+                <img className=" w-45 h-10 " src="/img/Nomsiz dizayn (1).png" alt="" />
             </div>
             <div className="info py-2 ">
                 <span className="text-white text-[14px] font-normal leading-[4px] " >Oliy ta'lim muassasalarining yagona elektron kutubxona axborot tizimi
